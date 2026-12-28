@@ -123,3 +123,6 @@ Nient'altro. In Dolphin lo spazio non attiva più la modalità selezione finché
 ## Licenza
 
 GPL-2.0-or-later, firmata ness1-contempt. Progetto indipendente, non affiliato a KDE o Apple.
+La comunità KDE sta lavorando a una propria anteprima, [Kiview](https://invent.kde.org/danagost/Kiview), pensata per Dolphin e Plasma.
+
+PeekSpacE è stato scritto con l'aiuto di un assistente IA (Claude).
