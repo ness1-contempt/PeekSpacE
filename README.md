@@ -150,7 +150,7 @@ Texts are in English in the code. Italian is included, in `po/it/peekspace.po`. 
 
 ## License
 
-GPL-2.0-or-later, see [LICENSES/GPL-2.0-or-later.txt](LICENSES/GPL-2.0-or-later.txt). Some of the libraries it uses
+GPL-2.0-or-later, see [LICENSE](LICENSE). Some of the libraries it uses
 (such as Qt Quick 3D) are available under GPL version 3, so the compiled plugin is distributed under its terms.
 
 PeekSpacE is an independent project, not affiliated with KDE or Apple.
