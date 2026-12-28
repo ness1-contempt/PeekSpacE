@@ -1,0 +1,14 @@
+{
+    "KPlugin": {
+        "Name": "PeekSpacE",
+        "Description": "File preview with the space bar",
+        "Description[it]": "Anteprima dei file con la barra spaziatrice",
+        "License": "GPL-2.0-or-later",
+        "Version": "1.0",
+        "Authors": [
+            {
+                "Name": "ness1-contempt"
+            }
+        ]
+    }
+}

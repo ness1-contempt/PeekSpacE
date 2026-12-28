@@ -1,0 +1,319 @@
+# SPDX-FileCopyrightText: 2026 ness1-contempt
+# SPDX-License-Identifier: GPL-2.0-or-later
+msgid ""
+msgstr ""
+"Project-Id-Version: peekspace 1.0\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Cannot create the temporary copy"
+msgstr "Impossibile creare la copia temporanea"
+
+msgid "Empty archive"
+msgstr "Archivio vuoto"
+
+msgid "The folder contains password-protected files"
+msgstr "La cartella contiene file protetti da password"
+
+msgid "Folder too large to drag (over 500 MB)"
+msgstr "Cartella troppo grande da trascinare (oltre 500 MB)"
+
+msgid "Password-protected file"
+msgstr "File protetto da password"
+
+msgid "This is only a link to another file"
+msgstr "È solo un collegamento a un altro file"
+
+msgid "File too large to preview (over 200 MB)"
+msgstr "File troppo grande per l'anteprima (oltre 200 MB)"
+
+msgid "Damaged or unreadable archive"
+msgstr "Archivio danneggiato o non leggibile"
+
+msgid "Password-protected archive: the file names are encrypted too"
+msgstr "Archivio protetto da password: anche i nomi dei file sono cifrati"
+
+msgid "incomplete list"
+msgstr "elenco incompleto"
+
+msgid "Damaged file: cannot extract it"
+msgstr "File danneggiato: impossibile estrarlo"
+
+msgid "The archive can no longer be read"
+msgstr "L'archivio non si può più leggere"
+
+msgid "Out of temporary space"
+msgstr "Spazio temporaneo esaurito"
+
+msgid "The folder contains too many files"
+msgstr "La cartella contiene troppi file"
+
+msgid "Damaged archive: the folder cannot be fully extracted"
+msgstr "Archivio danneggiato: la cartella non si può estrarre tutta"
+
+msgid "Damaged or unreadable model"
+msgstr "Modello danneggiato o non leggibile"
+
+msgid "Model too large to preview"
+msgstr "Modello troppo grande per l'anteprima"
+
+msgid "Compressed model: this kind of compression is not supported"
+msgstr "Modello compresso: questo tipo di compressione non è supportato"
+
+msgid "Text FBX is not supported"
+msgstr "FBX in formato testo: non supportato"
+
+msgid "The file contains no surfaces to show"
+msgstr "Il file non contiene superfici da mostrare"
+
+msgid "calculating…"
+msgstr "calcolo in corso…"
+
+msgid "not calculated (remote folder)"
+msgstr "non calcolato (cartella remota)"
+
+msgid "empty folder"
+msgstr "cartella vuota"
+
+msgid "Password-protected PDF"
+msgstr "PDF protetto da password"
+
+msgid "Damaged or unreadable PDF"
+msgstr "PDF danneggiato o non leggibile"
+
+msgid "Empty file"
+msgstr "File vuoto"
+
+msgid "Opening the comic…"
+msgstr "Apro il fumetto…"
+
+msgid "DRM-protected book: it can only be read with its own program"
+msgstr "Libro protetto da DRM: si può leggere solo con il suo programma"
+
+msgid "Previewing books requires mupdf-tools"
+msgstr "Per l'anteprima dei libri serve mupdf-tools"
+
+msgid "Preview failed: the book may be damaged or protected"
+msgstr "Anteprima non riuscita: il libro potrebbe essere danneggiato o protetto"
+
+msgid "Preparing the preview…"
+msgstr "Preparo l'anteprima…"
+
+msgid "This preview requires LibreOffice"
+msgstr "Per l'anteprima serve LibreOffice"
+
+msgid "Preview failed: the document may be damaged or password-protected"
+msgstr "Anteprima non riuscita: il documento potrebbe essere danneggiato o protetto da password"
+
+msgid "Reading the archive…"
+msgstr "Leggo l'archivio…"
+
+msgid "Loading the model…"
+msgstr "Carico il modello…"
+
+msgid "This format cannot be played"
+msgstr "Formato non riproducibile"
+
+msgid "Damaged or unreadable font"
+msgstr "Font danneggiato o non leggibile"
+
+msgid "link"
+msgstr "collegamento"
+
+msgid "1 link skipped"
+msgid_plural "%1 links skipped"
+msgstr[0] "1 collegamento saltato"
+msgstr[1] "%1 collegamenti saltati"
+
+msgid "password protected"
+msgstr "con password"
+
+msgctxt "progress"
+msgid "reading %1%"
+msgstr "lettura %1%"
+
+msgid "beginning only"
+msgstr "solo l'inizio"
+
+msgid "1 file"
+msgid_plural "%1 files"
+msgstr[0] "1 file"
+msgstr[1] "%1 file"
+
+msgctxt "size after extraction"
+msgid "%1 extracted"
+msgstr "%1 estratti"
+
+msgid "1 item"
+msgid_plural "%1 items"
+msgstr[0] "1 elemento"
+msgstr[1] "%1 elementi"
+
+msgid "1 glyph"
+msgid_plural "%1 glyphs"
+msgstr[0] "1 glifo"
+msgstr[1] "%1 glifi"
+
+msgctxt "sample text for fonts"
+msgid "The quick brown fox jumps over the lazy dog"
+msgstr "La volpe vola sulla laguna, perché no?"
+
+msgid "The linked file %1 is missing"
+msgstr "Manca il file collegato %1"
+
+msgid "1 triangle"
+msgid_plural "%1 triangles"
+msgstr[0] "1 triangolo"
+msgstr[1] "%1 triangoli"
+
+msgid "Page %1 cannot be read"
+msgstr "La pagina %1 non si può leggere"
+
+msgid "Keep holding: preparing %1…"
+msgstr "Tieni premuto: preparo %1…"
+
+msgid "Extracting %1…"
+msgstr "Estraggo %1…"
+
+msgid "1 byte"
+msgid_plural "%1 bytes"
+msgstr[0] "1 byte"
+msgstr[1] "%1 byte"
+
+msgctxt "permission"
+msgid "Read, Write and Execute"
+msgstr "Scrittura ed Esecuzione"
+
+msgctxt "permission"
+msgid "Read and Write"
+msgstr "Scrittura"
+
+msgctxt "permission"
+msgid "Write only and Execute"
+msgstr "Solo scrittura ed Esecuzione"
+
+msgctxt "permission"
+msgid "Write only"
+msgstr "Solo scrittura"
+
+msgctxt "permission"
+msgid "Read and Execute"
+msgstr "Lettura ed Esecuzione"
+
+msgctxt "permission"
+msgid "Read"
+msgstr "Lettura"
+
+msgctxt "permission"
+msgid "Execute only"
+msgstr "Solo esecuzione"
+
+msgctxt "permission"
+msgid "None"
+msgstr "Nessuno"
+
+msgctxt "file property"
+msgid "Type"
+msgstr "Tipo"
+
+msgctxt "file property"
+msgid "Link to"
+msgstr "Collegamento a"
+
+msgctxt "file property"
+msgid "Contents"
+msgstr "Contenuto"
+
+msgctxt "file property"
+msgid "Size"
+msgstr "Dimensione"
+
+msgctxt "file property"
+msgid "Opens with"
+msgstr "Si apre con"
+
+msgctxt "file property"
+msgid "Location"
+msgstr "Posizione"
+
+msgctxt "file property"
+msgid "Owner"
+msgstr "Proprietario"
+
+msgctxt "file property"
+msgid "Permissions"
+msgstr "Permessi"
+
+msgctxt "file property"
+msgid "Inside"
+msgstr "Dentro"
+
+msgctxt "file property"
+msgid "Created"
+msgstr "Creazione"
+
+msgctxt "file property"
+msgid "Modified"
+msgstr "Modifica"
+
+msgctxt "file property"
+msgid "Last accessed"
+msgstr "Ultimo accesso"
+
+msgctxt "date and time, in the format of QDateTime::toString"
+msgid "d MMMM yyyy, HH:mm"
+msgstr "d MMMM yyyy, HH:mm"
+
+msgctxt "owner of a file"
+msgid "%1 (group %2)"
+msgstr "%1 (gruppo %2)"
+
+msgctxt "files, subfolders"
+msgid "%1, %2"
+msgstr "%1, %2"
+
+msgid "1 subfolder"
+msgid_plural "%1 subfolders"
+msgstr[0] "1 sottocartella"
+msgstr[1] "%1 sottocartelle"
+
+msgctxt "%1 is the file format"
+msgid "%1 3D model"
+msgstr "Modello 3D %1"
+
+msgctxt "%1 is an archive"
+msgid "in %1"
+msgstr "in %1"
+
+msgid "zoom %1%"
+msgstr "zoom %1%"
+
+msgid "sheet %1 of %2"
+msgstr "foglio %1 di %2"
+
+msgid "page %1 of %2"
+msgstr "pagina %1 di %2"
+
+msgid "Page %1 is damaged"
+msgstr "La pagina %1 è rovinata"
+
+msgid "Copying is not allowed by this PDF"
+msgstr "Copia non consentita da questo PDF"
+
+msgid "Copy"
+msgstr "Copia"
+
+msgid "Select All"
+msgstr "Seleziona tutto"
+
+msgid "Copy Image"
+msgstr "Copia immagine"
+
+msgid "Open a Copy (Read-Only)"
+msgstr "Apri una copia (sola lettura)"
+
+msgid "Open with Default Application"
+msgstr "Apri con il programma predefinito"
